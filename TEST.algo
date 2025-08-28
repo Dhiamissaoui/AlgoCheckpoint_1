@@ -1,0 +1,66 @@
+// ALGORITHM algorithm_name
+// VAR
+//     age:integer;
+// BEGIN
+//     write("enter youre age ");
+//     Read(age);
+//     IF (age<18) THEN
+//         write("mineur");
+//     IF (age<60 AND age>18) THEN
+//         write("adult");
+//     ELSE
+//         write("majeur");
+//     END_IF
+// END
+
+// ALGORITHM somme
+// VAR 
+//     R:integer:= 0
+// BEGIN
+//     FOR VAR i FROM 1 TO 5 STEP 1  DO
+//         R=R+i
+//     END_FOR
+//     write(R);
+// END
+
+//  ALGORITHM produit
+
+//  VAR 
+//     a,b,somme,produit:integer
+// BEGIN
+//     somme = a + b;
+//     produit = a * b;
+//     write(somme);
+//     write(produit);
+// END
+
+// ALGORITHM odd_even
+
+// VAR
+//     x:integer;
+// BEGIN
+//     IF (a MOD 2 == 0) THEN
+//         write("this number is odd");
+//     ELSE
+//         write("this number is even");
+// END
+
+ALGORITHM e5er ex
+
+VAR
+    c:CHAR
+    cl:integer:=0
+    cm:integer:=1
+    cv:integer:=0
+BEGIN
+    REPEAT
+        write("write you're sentense :");
+        Read(c);
+        cl=cl+1;//n le conteur
+        IF(c="")THEN cm=cm+1;
+        IF(c="a" OR c="A" OR c="e" OR c="E" OR c="i" OR c="I" OR c="o" OR c="O" OR c="u" OR c= "U" OR c="y" OR c="Y")THEN cv:=cv+1;
+    UNTIL (c=".")
+    write(cl);
+    write(cm);
+    write(cv);
+END
